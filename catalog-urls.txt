@@ -9,3 +9,5 @@ https://www.earlyeffect.rocks/chekhov/metadata.json
 https://www.earlyeffect.rocks/sbt-splice/metadata.json
 https://www.earlyeffect.rocks/conduit/metadata.json
 https://www.earlyeffect.rocks/heddle/metadata.json
+https://www.earlyeffect.rocks/histos/metadata.json
+https://www.earlyeffect.rocks/terret/metadata.json
