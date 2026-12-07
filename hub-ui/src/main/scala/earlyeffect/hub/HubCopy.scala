@@ -31,7 +31,7 @@ object HubCopy:
       "write",
       "Write",
       "The domain lives in the types, and UI is the same ZIO all the way to the DOM.",
-      Vector("heddle", "ascent", "conduit", "saferis", "mechanoid"),
+      Vector("heddle", "ascent", "conduit", "saferis", "mechanoid", "terret"),
     ),
     Layer(
       "prove",
@@ -43,7 +43,7 @@ object HubCopy:
       "ship",
       "Ship",
       "The build is the source of truth: YAML does not get a vote.",
-      Vector("zipx", "sbt-dynver-ci", "sbt-splice"),
+      Vector("zipx", "sbt-dynver-ci", "sbt-splice", "histos"),
     ),
   )
 
@@ -53,6 +53,7 @@ object HubCopy:
     "conduit" -> "Unidirectional state on ZIO. Actions, handlers, lenses. JVM, Scala.js, and Native.",
     "saferis" -> "Type-safe SQL for Scala 3 and ZIO. Injection is a compile error. Dialects gate what exists.",
     "mechanoid" -> "Typed finite state machines on ZIO. States and events as enums. Assemblies checked at compile time.",
+    "terret"        -> "Typed code mode for a coding host. The host runs the job; you set the ceiling.",
     "specular"      -> "Tests-as-docs. A DocSpec asserts in CI and SSR-renders through Ascent.",
     "chekhov"       -> "ZIO-first Playwright. If the UI shows a control, a test should be able to fire it.",
     "mermoid"       -> "Mermaid to SVG in Scala 3, styled with real CSS. No Chrome, no Node at page load.",
@@ -61,6 +62,7 @@ object HubCopy:
     "sbt-zipx"      -> "sbt 2 plugin: the build describes its own GitHub Actions CI.",
     "sbt-dynver-ci" -> "Cache-friendly dynver: stable jar names between tags so CI caches actually hit.",
     "sbt-splice"    -> "Splice pinned JS into Scala.js linker output. No npm. No Node.",
+    "histos"        -> "A Scala build tool. The build is a program, and the work is an effect.",
   )
 
   final case class ProofBeat(label: String, compiles: String, fails: String, note: String)
